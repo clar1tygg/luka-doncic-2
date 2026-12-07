@@ -1,0 +1,34 @@
+{
+  "program": {
+    "title": "Юриспруденция (бакалавриат), Факультет права НИУ ВШЭ",
+    "description": "Программа готовит юристов с теоретической базой и практическими навыками, с акцентом на правовое регулирование экономических отношений.",
+    "programUrl": "https://www.hse.ru/ba/law/"
+  },
+  "student": {
+    "role": "Студент программы",
+    "name": "Гайнуллин Тимерлан Марселевич",
+    "photo": "images/student.jpg",
+    "alt": "Фото студента Тимерлана Гайнуллина",
+    "email": "timagaynullin@edu.hse.ru",
+    "kr1Url": "https://clar1tygg.github.io/luka-doncic/",
+    "kr2Url": "TODO: ссылка на КР2"
+  },
+  "people": [
+    {
+      "role": "Руководитель программы",
+      "name": "Виноградов Вадим Александрович",
+      "photo": "https://www.hse.ru/org/persons/cimage/68473",
+      "alt": "Фото Виноградова Вадима Александровича",
+      "email": "vavinogradov@hse.ru",
+      "siteUrl": "https://www.hse.ru/org/persons/68473/"
+    },
+    {
+      "role": "Менеджер программы",
+      "name": "Бахарева Татьяна Анатольевна",
+      "photo": "https://www.hse.ru/org/persons/cimage/101187082",
+      "alt": "Фото Бахаревой Татьяны Анатольевны",
+      "email": "tbakhareva@hse.ru",
+      "siteUrl": "https://www.hse.ru/org/persons/101187082"
+    }
+  ]
+}

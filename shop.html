@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Магазин</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">Лука Дончич</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Меню">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                <li class="nav-item"><a class="nav-link" href="biography.html">Биография</a></li>
+                <li class="nav-item"><a class="nav-link" href="career.html">Карьера в НБА</a></li>
+                <li class="nav-item"><a class="nav-link" href="national.html">Сборная Словении</a></li>
+                <li class="nav-item"><a class="nav-link" href="gallery.html">Фото</a></li>
+                <li class="nav-item"><a class="nav-link active" aria-current="page" href="shop.html">Магазин</a></li>
+                <li class="nav-item"><a class="nav-link" href="student.html">О студенте</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main class="container py-4" id="top">
+    <h1 class="mb-3">Магазин: заказ джерси</h1>
+    <p class="text-secondary">Поля уже заполнены примерами. Измените их и нажмите «Заказать».
+        Данные уходят на сервер <code>httpbin.org</code>, который возвращает их обратно — так видно, что форма работает.</p>
+
+    <!-- method="post": данные отправляются в теле запроса. action — адрес сервера, куда уходит форма. -->
+    <form action="https://httpbin.org/post" method="post" target="_blank" class="col-lg-7">
+
+        <!-- Текстовые поля: type="text". name — имя, под которым данные уйдут на сервер -->
+        <div class="mb-3">
+            <label for="customer_name" class="form-label">Имя</label>
+            <input type="text" class="form-control" id="customer_name" name="customer_name" value="Тимерлан" required>
+        </div>
+
+        <div class="mb-3">
+            <label for="jersey_name" class="form-label">Надпись на джерси</label>
+            <input type="text" class="form-control" id="jersey_name" name="jersey_name" value="DONCIC" required>
+        </div>
+
+        <!-- Числовые поля: type="number". min задаёт минимальное значение -->
+        <div class="row">
+            <div class="col-6 mb-3">
+                <label for="jersey_number" class="form-label">Номер</label>
+                <input type="number" class="form-control" id="jersey_number" name="jersey_number" value="77" min="0" max="99" required>
+            </div>
+            <div class="col-6 mb-3">
+                <label for="quantity" class="form-label">Количество</label>
+                <input type="number" class="form-control" id="quantity" name="quantity" value="1" min="1" required>
+            </div>
+        </div>
+
+        <div class="mb-3">
+            <label for="team" class="form-label">Команда</label>
+            <select class="form-select" id="team" name="team">
+                <option value="lakers" selected>Лейкерс</option>
+                <option value="dallas">Даллас</option>
+                <option value="slovenia">Словения</option>
+            </select>
+        </div>
+
+        <!-- Радиокнопки: type="radio" с одинаковым name. Из группы можно выбрать только одну -->
+        <fieldset class="mb-3">
+            <legend class="form-label fs-6">Размер</legend>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="size" id="size_m" value="M">
+                <label class="form-check-label" for="size_m">M</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="size" id="size_l" value="L" checked>
+                <label class="form-check-label" for="size_l">L</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="size" id="size_xl" value="XL">
+                <label class="form-check-label" for="size_xl">XL</label>
+            </div>
+        </fieldset>
+
+        <fieldset class="mb-3">
+            <legend class="form-label fs-6">Добавить к заказу</legend>
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" name="extras" id="extra_box" value="box" checked>
+                <label class="form-check-label" for="extra_box">Подарочная коробка</label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" name="extras" id="extra_poster" value="poster">
+                <label class="form-check-label" for="extra_poster">Постер</label>
+            </div>
+        </fieldset>
+
+        <div class="mb-4">
+            <label for="delivery_date" class="form-label">Дата доставки</label>
+            <input type="date" class="form-control" id="delivery_date" name="delivery_date" value="2026-12-20">
+        </div>
+
+        <button type="submit" class="btn btn-warning">Заказать</button>
+        <button type="reset" class="btn btn-outline-secondary">Очистить</button>
+    </form>
+
+    <p class="mt-4 text-end"><a href="#top">Наверх</a></p>
+</main>
+
+<footer class="container border-top py-3 text-secondary">
+    Автор: Гайнуллин Тимерлан, группа БЮР2503
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

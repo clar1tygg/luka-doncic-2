@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Главная</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- НАВИГАЦИЯ: одинаковая на всех страницах. aria-current="page" отмечает текущую страницу. -->
+<nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">Лука Дончич</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Меню">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Главная</a></li>
+                <li class="nav-item"><a class="nav-link" href="biography.html">Биография</a></li>
+                <li class="nav-item"><a class="nav-link" href="career.html">Карьера в НБА</a></li>
+                <li class="nav-item"><a class="nav-link" href="national.html">Сборная Словении</a></li>
+                <li class="nav-item"><a class="nav-link" href="gallery.html">Фото</a></li>
+                <li class="nav-item"><a class="nav-link" href="shop.html">Магазин</a></li>
+                <li class="nav-item"><a class="nav-link" href="student.html">О студенте</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main class="container py-4" id="top">
+    <h1 class="mb-3">Лука Дончич</h1>
+
+    <!-- Закладки: ссылки на разделы внутри страницы -->
+    <p>
+        <a href="#about">Кто такой Лука</a> |
+        <a href="#facts">Факты</a> |
+        <a href="#site">Что есть на сайте</a> |
+        <a href="#top">Наверх</a>
+    </p>
+
+    <section id="about" class="row align-items-center mb-5">
+        <div class="col-md-5 mb-3 mb-md-0">
+            <img src="images/luka_main.jpg" class="img-fluid rounded" alt="Джерси Луки с номером 77">
+        </div>
+        <div class="col-md-7">
+            <h2 class="h4">Кто такой Лука</h2>
+            <p><b>Лука Дончич</b> — словенский баскетболист, игрок НБА. Он играет в защите, но хорошо
+                набирает очки и делает передачи. Его называют <i>Luka Magic</i>.</p>
+            <p>Лука играл за испанский клуб «Реал Мадрид», потом за «Даллас Маверикс»,
+                а с 2025 года играет за «Лос-Анджелес Лейкерс».</p>
+            <p class="text-secondary small">На фото: джерси с номером 77, под этим номером Лука играет в НБА.</p>
+        </div>
+    </section>
+
+    <section id="facts" class="mb-5">
+        <h2 class="h4">Факты</h2>
+        <ul class="list-group">
+            <li class="list-group-item">Родился 28 февраля 1999 года</li>
+            <li class="list-group-item">Город: Любляна (Словения)</li>
+            <li class="list-group-item">Рост: 198 см</li>
+            <li class="list-group-item">Номер: 77</li>
+        </ul>
+    </section>
+
+    <section id="site" class="mb-5">
+        <h2 class="h4">Что есть на сайте</h2>
+        <ol>
+            <li><a href="biography.html">Биография</a></li>
+            <li><a href="career.html">Карьера в НБА</a></li>
+            <li><a href="national.html">Сборная Словении</a></li>
+            <li><a href="gallery.html">Фото</a></li>
+            <li><a href="shop.html">Магазин (форма заказа)</a></li>
+            <li><a href="student.html">О студенте и программе</a></li>
+        </ol>
+    </section>
+
+    <p class="text-end"><a href="#top">Наверх</a></p>
+</main>
+
+<footer class="container border-top py-3 text-secondary">
+    Автор: Гайнуллин Тимерлан, группа БЮР2503
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

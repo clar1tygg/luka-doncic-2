@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Форма «Реала»",
+    "description": "Лука играл под номером 7 в «Реал Мадрид».",
+    "img": "images/jersey_real.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Форма «Далласа»",
+    "description": "Номер 77 в «Даллас Маверикс» (2018–2025).",
+    "img": "images/jersey_dallas.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Форма «Лейкерс»",
+    "description": "Номер 77 в «Лос-Анджелес Лейкерс» с 2025 года.",
+    "img": "images/jersey_lakers.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Форма сборной Словении",
+    "description": "Сборная Словении, номер 77.",
+    "img": "images/jersey_slovenia.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Приз Евролиги",
+    "description": "Приз самому ценному игроку Евролиги 2018.",
+    "img": "images/trophy_euroleague.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Приз новичку года",
+    "description": "Приз лучшему новичку НБА 2019.",
+    "img": "images/trophy_roy.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Флаг Словении",
+    "description": "Родина Луки.",
+    "img": "images/flag_slovenia.png"
+  },
+  {
+    "id": 8,
+    "title": "Баскетбольная площадка",
+    "description": "Фото баскетбольной площадки.",
+    "img": "images/court.jpg"
+  }
+]
