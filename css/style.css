@@ -12,7 +12,8 @@
         font-size: 1.6rem;
     }
 }
-.card-img-top[src*="flag"] {
+.card-img-top[src*="flag"],
+.card-img-top[src*="court"] {
     object-fit: contain;
     background-color: #f8f9fa;
 }
