@@ -12,3 +12,7 @@
         font-size: 1.6rem;
     }
 }
+.card-img-top[src*="flag"] {
+    object-fit: contain;
+    background-color: #f8f9fa;
+}
