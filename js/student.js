@@ -1,14 +1,11 @@
-// Загружаем данные о программе, студенте и руководстве из файла data/student.json.
 fetch("data/student.json")
   .then(response => response.json())
   .then(({ program, student, people }) => {
-    // Программа: textContent вставляет именно текст, а не HTML, это безопасно.
     document.title = program.title;
     document.querySelector("#program-title").textContent = program.title;
     document.querySelector("#program-description").textContent = program.description;
     document.querySelector("#program-url").href = program.programUrl;
 
-    // Студент
     const photo = document.querySelector("#student-photo");
     photo.src = student.photo;
     photo.alt = student.alt;
@@ -20,8 +17,6 @@ fetch("data/student.json")
     document.querySelector("#student-kr1").href = student.kr1Url;
     document.querySelector("#student-kr2").href = student.kr2Url;
 
-    // Руководство: для каждого человека строим карточку Bootstrap.
-    // Каждая карточка — один элемент сетки (col), поэтому строка row делит её на столбцы.
     document.querySelector("#people-list").innerHTML = people
       .map(person => `
         <div class="col">
@@ -38,5 +33,4 @@ fetch("data/student.json")
       `)
       .join("");
   })
-  // Если файл не загрузился или данные не разобрались, пишем ошибку в консоль.
   .catch(error => console.error("Не удалось загрузить данные о студенте:", error));

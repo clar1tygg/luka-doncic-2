@@ -34,13 +34,8 @@
 
 <main class="container py-4" id="top">
     <h1 class="mb-3">Магазин: заказ джерси</h1>
-    <p class="text-secondary">Поля уже заполнены примерами. Измените их и нажмите «Заказать».
-        Данные уходят на сервер <code>httpbin.org</code>, который возвращает их обратно — так видно, что форма работает.</p>
-
-    <!-- method="post": данные отправляются в теле запроса. action — адрес сервера, куда уходит форма. -->
     <form action="https://httpbin.org/post" method="post" target="_blank" class="col-lg-7">
 
-        <!-- Текстовые поля: type="text". name — имя, под которым данные уйдут на сервер -->
         <div class="mb-3">
             <label for="customer_name" class="form-label">Имя</label>
             <input type="text" class="form-control" id="customer_name" name="customer_name" value="Тимерлан" required>
@@ -51,7 +46,6 @@
             <input type="text" class="form-control" id="jersey_name" name="jersey_name" value="DONCIC" required>
         </div>
 
-        <!-- Числовые поля: type="number". min задаёт минимальное значение -->
         <div class="row">
             <div class="col-6 mb-3">
                 <label for="jersey_number" class="form-label">Номер</label>
@@ -72,7 +66,6 @@
             </select>
         </div>
 
-        <!-- Радиокнопки: type="radio" с одинаковым name. Из группы можно выбрать только одну -->
         <fieldset class="mb-3">
             <legend class="form-label fs-6">Размер</legend>
             <div class="form-check form-check-inline">
