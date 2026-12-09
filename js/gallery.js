@@ -1,8 +1,6 @@
-// Загружаем список фото из файла data/gallery.json.
 fetch("data/gallery.json")
   .then(response => response.json())
   .then(items => {
-    // Каждый элемент массива превращаем в карточку Bootstrap и склеиваем в одну строку HTML.
     document.querySelector("#gallery-list").innerHTML = items
       .map(item => `
         <div class="col">
@@ -17,5 +15,4 @@ fetch("data/gallery.json")
       `)
       .join("");
   })
-  // Если файл не загрузился, пишем ошибку в консоль.
   .catch(error => console.error("Не удалось загрузить галерею:", error));
